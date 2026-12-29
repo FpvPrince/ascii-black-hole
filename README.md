@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/axiom-rite.svg" width="100%" alt="AXIOM RITE / ASCII Black Hole"></p>
+
 # ASCII Black Hole
 
 A black hole made of text. One terminal command swallows its own source code and collapses into a singularity.
@@ -48,3 +50,7 @@ The story, camera path and beats are the constants at the top of the same file.
 ## License
 
 [MIT](LICENSE)
+
+---
+
+<p align="center"><a href="https://github.com/FpvPrince">ISHARADJA</a> &nbsp; / &nbsp; <a href="https://datadiver-ru.github.io/">AXIOM RITE</a> &nbsp; / &nbsp; <a href="mailto:isharadja69@gmail.com">isharadja69@gmail.com</a></p>
